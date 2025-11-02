@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IC naar Bestemming</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: "Roboto Slab", serif;
+      background-color: #f4f6fa;
+      color: #002b7f;
+    }
+
+    .screen {
+      width: 600px;
+      background-color: white;
+      border: 2px solid #d5dbe5;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+      border-radius: 4px;
+      overflow: hidden;
+      margin: 40px auto;
+    }
+
+    .header {
+      background-color: #2f5597;
+      color: white;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 25px;
+    }
+
+    .header .title {
+      font-size: 1.1rem;
+    }
+
+    .header .destination {
+      font-size: 1.8rem;
+      font-weight: 700;
+      color: #ffcc00;
+    }
+
+    .header .time {
+      font-size: 1.4rem;
+      font-weight: 500;
+    }
+
+    .content {
+      padding: 25px;
+    }
+
+    .next-stop {
+      font-size: 1rem;
+      margin-bottom: 20px;
+    }
+
+    .next-stop strong {
+      font-weight: 700;
+    }
+
+    .timeline {
+      border-left: 2px solid #2f5597;
+      margin-left: 15px;
+      padding-left: 20px;
+      color: #333;
+      font-size: 0.95rem;
+    }
+
+    .timeline-item {
+      margin-bottom: 15px;
+      position: relative;
+    }
+
+    .timeline-item::before {
+      content: '';
+      position: absolute;
+      left: -23px;
+      top: 5px;
+      width: 10px;
+      height: 10px;
+      background-color: white;
+      border: 2px solid #2f5597;
+      border-radius: 50%;
+    }
+
+    .timeline-item strong {
+      display: block;
+      color: #002b7f;
+      font-weight: 600;
+    }
+
+    .timeline-item.red {
+      color: #e00000;
+    }
+
+    .wagons {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin-top: 20px;
+      justify-items: center;
+    }
+
+    .wagon {
+      background-color: #002b7f;
+      color: white;
+      border-radius: 10px;
+      text-align: center;
+      padding: 25px 0;
+      font-size: 1.2rem;
+      font-weight: 700;
+      width: 100px;
+      position: relative;
+    }
+
+    .wagon small {
+      display: block;
+      font-size: 0.7rem;
+      font-weight: 400;
+      margin-top: 5px;
+    }
+
+    .wagon img {
+      width: 20px;
+      height: auto;
+      display: block;
+      margin: 0 auto 5px;
+    }
+  </style>
+</head>
+<body>
+  <div class="screen">
+    <div class="header">
+      <div>
+        <div class="title">IC naar:</div>
+        <div class="destination">Bestemming</div>
+      </div>
+      <div class="time">09:30</div>
+    </div>
+
+    <div class="content">
+      <div class="next-stop">
+        Volgende stop:
+      </div>
+
+      <div class="timeline">
+        <div class="timeline-item">
+          <strong>Bestemming</strong>
+        </div>
+        <div class="timeline-item red">
+          <strong>Tijd: Bestemming</strong> +… min
+        </div>
+        <div class="timeline-item red">
+          <strong>Tijd: Bestemming</strong> Perron …
+        </div>
+        <div class="timeline-item">
+          <strong>Tijd: Eindbestemming</strong>
+        </div>
+      </div>
+
+      <div class="wagons">
+        <div class="wagon">1<small>1st class</small></div>
+        <div class="wagon">
+          2
+          <img src="https://upload.wikimedia.org/wikipedia/commons/3/3b/Bicycle_icon.svg" alt="fiets">
+        </div>
+        <div class="wagon">3</div>
+        <div class="wagon">4</div>
+        <div class="wagon">5</div>
+        <div class="wagon">6</div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
